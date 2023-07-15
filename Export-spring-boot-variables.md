@@ -1,3 +1,4 @@
+```
 function export_java_env {
   java_environments=""
   echo_log "## Exporting Java Environment Variables ##"
@@ -13,3 +14,4 @@ function export_java_env {
 
 export_java_env
 java $SPRINGBOOT_OPTS -jar $jar_file_name
+```
